@@ -1,0 +1,2 @@
+prototype link: https://www.figma.com/proto/kWedMFiYqDB49QKHjXLH5t/Mobile-App-Sign-Up-flow?node-id=0-1&t=FCnoW6NRvRHMrebb-1
+design link: https://www.figma.com/design/kWedMFiYqDB49QKHjXLH5t/Mobile-App-Sign-Up-flow?node-id=0-1&t=FCnoW6NRvRHMrebb-1
